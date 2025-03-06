@@ -18,6 +18,7 @@
 package org.kotlincrypto.random.internal
 
 import kotlinx.cinterop.ExperimentalForeignApi
+import org.kotlincrypto.random.internal.cinterop.SYS_getrandom
 
 @OptIn(ExperimentalForeignApi::class)
 internal actual inline fun _SYS_getrandom(): Int = SYS_getrandom
